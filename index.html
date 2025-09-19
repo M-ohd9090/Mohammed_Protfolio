@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mohammed Tabraiz — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="logo">Tabraiz</div>
+    <ul class="nav-list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="theme-toggle" class="theme-toggle">🌙</button>
+      <button id="menu-toggle" class="menu-toggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header id="home" class="hero section">
+    <div class="hero-left">
+      <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+      <h1>Hi, I'm <span class="name">Mohammed Tabraiz</span></h1>
+      <h2 class="role">a <span id="typing"></span></h2>
+      <p class="lead">
+        I build efficient web applications and solve real-world problems using Python, JavaScript and databases.
+        Clean code, helpful UIs and learning new tech are what I love.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn" href="assets/Resume_md.docx" target="_blank">Download Resume</a>
+        <a class="btn btn-ghost" href="#projects">See My Work</a>
+      </div>
+    </div>
+
+    <div class="hero-right">
+      <div class="photo-frame">
+        <img src="images/Prot.jpg" alt="Mohammed Tabraiz photo" loading="lazy">
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p class="muted">
+      I’m a BCA Science student from Pune. I specialize in Python, SQL and frontend technologies.
+      I enjoy creating efficient, user-friendly applications and continuously learning new skills.
+      When I’m not coding, I love reading tech blogs, exploring new frameworks and contributing to open-source projects.
+      My goal is to leverage technology to solve real-world problems and make a positive impact.
+      Feel free to connect with me on LinkedIn or check out my GitHub for more projects!
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span class="skill">Python</span>
+      <span class="skill">SQL</span>
+      <span class="skill">HTML</span>
+      <span class="skill">CSS</span>
+      <span class="skill">JavaScript</span>
+      <span class="skill">React (learning)</span>
+      <span class="skill">Git / GitHub</span>
+      <span class="skill">Data Structures & Analysis using Python</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="card-media">
+          <img src="images/Login.png" alt="Study Planner Web Portal screenshot" loading="lazy">
+          <div class="card-overlay">
+            <h3>Study Planner Web Portal</h3>
+            <p>Real-time Study Tracker system using HTML, JS, Python & SQL.</p>
+            <div class="card-actions">
+              <a href="https://github.com/M-ohd9090/Study-Project" target="_blank" rel="noopener" class="chip">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="card-media">
+          <img src="images/Billing.png" alt="Grocery Billing App screenshot" loading="lazy">
+          <div class="card-overlay">
+            <h3>Grocery Billing App</h3>
+            <p>Desktop billing & receipt system built with Python (Tkinter).</p>
+            <div class="card-actions">
+              <a href="https://github.com/M-ohd9090/Grocery-Billing-Software" target="_blank" rel="noopener" class="chip">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </article>
+      <article class="project-card">
+        <div class="card-media">
+          <img src="images/Snake.png" alt="Snake Game screenshot" loading="lazy">
+          <div class="card-overlay">
+            <h3>Snake Game with AI mode</h3>
+            <p>Classic Snake game with a twist: AI-powered opponents!</p>
+            <div class="card-actions">
+              <a href="https://github.com/M-ohd9090/Python_AI_Game" target="_blank" rel="noopener" class="chip">GitHub</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <h2>Certifications</h2>
+    <ul class="timeline">
+      <li><strong>2025</strong> — Industrial Training Course (Under an Industrial trainer expert)</li>
+      <li><strong>2025</strong> — Web Development Bootcamp (Code Academy)</li>
+      <li><strong>2025</strong> — Python for Data Analyst (Simplilearn)</li>
+      <li><strong>2025</strong> — Fast Track coding using AI Tools (Udemy)</li>
+      <li><strong>2024</strong> — Web Designing Certificate (Vishwakarma University)</li>
+      <li><strong>2024</strong> — Data Structures in Python (Udemy)</li>
+      <li><strong>2023–2026</strong> — BCA Science, Pune</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <p class="muted">Prefer quick links? Find me here:</p>
+    <div class="social-links">
+      <a class="social" href="https://www.linkedin.com/in/mohammed-siddibilal-244886281/" target="_blank" rel="noopener">🔗 LinkedIn</a>
+      <a class="social" href="https://github.com/M-ohd9090" target="_blank" rel="noopener">💻 GitHub</a>
+      <a class="social" href="mailto:stmohd41@gmail.com">📧 Email</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© 2025 Mohammed Tabraiz Siddibilal — All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
